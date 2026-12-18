@@ -1,5 +1,4 @@
 ## Hi there 👋
-Interested in Cybersecurity,AI security
 
 <!--
 **Altaaa000/Altaaa000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
